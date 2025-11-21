@@ -19,6 +19,7 @@ By introducing build stages, we compile dependencies in an earlier stage and cop
 
 ```bash
 docker build -t multi-stage-image .
+```
 
 
 

@@ -14,12 +14,18 @@ Building using a single-stage Dockerfile:
 docker build -t single-stage-image .
 ```
 
+![Image1](Images/Image1.png)
+
+
 ## Multi-Stage Image
 By introducing build stages, we compile dependencies in an earlier stage and copy only the necessary runtime files into the final image. This significantly reduces the final image size:
 
 ```bash
 docker build -t multi-stage-image .
 ```
+
+![Image2](Images/Image2.png)
+
 
 
 
